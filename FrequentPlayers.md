@@ -49,6 +49,7 @@ Mark M
 Medi
 Michael
 Michalis
+Michel
 Mike
 Modi
 Morteza
@@ -70,6 +71,7 @@ Ronny
 Sandy
 Sarai
 Sasan
+Scarlet
 Sebastian
 Shannon
 Simon
