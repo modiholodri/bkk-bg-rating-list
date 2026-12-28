@@ -1,7 +1,6 @@
 Anton
 Aden
 Aidan
-Ali †
 Amanda
 Anders
 Armin
@@ -81,7 +80,6 @@ Ted
 Tom
 Tony
 Van
-Vinnie †
 Walter
 Will
 William
